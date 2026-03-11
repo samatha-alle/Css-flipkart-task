@@ -1,0 +1,106 @@
+body{
+    margin:0;
+    font-family: serif;
+}
+
+/* header */
+.header{
+    background: yellow;
+    padding:15px 30px;
+    font-size:26px;
+    font-weight:bold;
+    color:#1a4fb4;
+}
+
+/* banner */
+.banner{
+    height:300px;
+    background-image:url("background.jpg");
+    background-size:cover;
+    background-position:right;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.banner-text{
+    text-align:center;
+}
+
+.banner-text h1{
+    letter-spacing:6px;
+}
+
+.shop-btn{
+    background:green;
+    color:white;
+    border:none;
+    padding:8px 16px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* title */
+.title{
+    text-align:center;
+    margin:30px 0;
+    letter-spacing:5px;
+}
+
+/* cards container */
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-bottom:40px;
+}
+
+/* single card */
+.card{
+    width:220px;
+    background:#8fd0ff;
+    border-radius:12px;
+    padding:20px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;   /* spacing between image, text, button */
+}
+
+.card img{
+    width:90px;
+}
+
+.card h3{
+    margin:0;
+    font-size:26px;
+}
+
+.card p{
+    text-align:center;
+    font-size:14px;
+}
+
+.card button{
+    background:green;
+    color:white;
+    border:none;
+    padding:6px 14px;
+    border-radius:12px;
+    cursor:pointer;
+}
+.card button:hover{
+     background-color: lightgreen;
+}
+.card:hover{
+    background: linear-gradient(blue,red);
+}
+
+/* footer */
+.footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:12px;
+}
